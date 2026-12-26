@@ -18,8 +18,12 @@ webnewsdigest/
 ├── sources.json        # Target news sources and CSS selectors configuration
 ├── webnewsdigest.db    # Local SQLite database (generated at runtime)
 ├── requirements.txt    # Runtime dependencies
+├── README.md           # Project overview, setup, SQLite schema, CLI reference, and test guide
+├── LICENSE             # Repository license (standard GitHub spelling)
 ├── .gitignore          # Ignores .venv, SQLite DBs, digests/, and caches
-└── README.md
+└── tests/
+    ├── __init__.py     # Marks tests as a Python package
+    └── test_webnewsdigest.py  # Unit and pipeline tests for webnewsdigest.py
 ```
 
 ## Requirements
@@ -29,6 +33,10 @@ webnewsdigest/
 - **Packages** (in `requirements.txt`): `requests`, `beautifulsoup4`, `trafilatura`, `google-genai`, `pydantic`.
 
 ## Setup with a `.venv` Virtual Environment
+
+A Python environment is a self-contained directory that includes a specific version of Python and a set of installed packages. It is recommended using Python virtual environments for each project.
+
+Before running the digest commands, set the `GEMINI_API_KEY` environment variable with your Gemini API key (the shell snippets below set it for the current session only, so you can also persist it in your OS environment variables or a local `.env` file).
 
 ### Linux / macOS
 
