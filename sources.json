@@ -1,0 +1,38 @@
+[
+  {
+    "url": "https://hogar.xataka.com/tag/tecnologia",
+    "selector": "article h2 a"
+  },
+  {
+    "url": "https://www.xataka.com/tag/inteligencia-artificial",
+    "selector": "article h2 a"
+  },
+  {
+    "url": "https://hogar.xataka.com/tag/seguridad",
+    "selector": "article h2 a"
+  },
+  {
+    "url": "https://es.wired.com/tag/inteligencia-artificial",
+    "selector": "article a[href]"
+  },
+  {
+    "url": "https://www.technologyreview.es/temas/inteligencia-artificial",
+    "selector": null
+  },
+  {
+    "url": "https://www.silicon.es/",
+    "selector": "article h2 a"
+  },
+  {
+    "url": "https://wwwhatsnew.com/",
+    "selector": "article h2 a"
+  },
+  {
+    "url": "https://arstechnica.com/ai/",
+    "selector": "article h2 a"
+  },
+  {
+    "url": "https://www.bbc.com/technology",
+    "selector": "article a[href]"
+  }
+]
